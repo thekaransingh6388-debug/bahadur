@@ -1,550 +1,339 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
-    <title>PANKAJ BHARDWAJ | Stock Market Education</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitin Murarka — Official Channel</title>
+<meta name="description" content="Join the official channel of Nitin Murarka for market insights, learning resources and daily updates.">
+<meta name="robots" content="index, follow">
 
-    <!-- ============================================ -->
-    <!-- ✅ META PIXEL CODE (NEW ID: 2000733960592444) -->
-    <!-- ============================================ -->
-    <script>
-        !function(f,b,e,v,n,t,s)
-        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-        n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];
-        s.parentNode.insertBefore(t,s)}(window, document,'script',
-        'https://connect.facebook.net/en_US/fbevents.js');
-        fbq('init', '2000733960592444');
-        fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=2000733960592444&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- ============= END META PIXEL ============== -->
+<!-- ============ META PIXEL ============ -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1156295333539920');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1156295333539920&ev=PageView&noscript=1"
+/></noscript>
+<!-- ============ END META PIXEL ============ -->
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+  :root{
+    --bg:#0b1020;
+    --bg2:#111a33;
+    --card:#141e3a;
+    --accent:#00c2ff;
+    --accent2:#22e0a1;
+    --txt:#eaf1ff;
+    --muted:#9fb0d0;
+  }
 
-        body {
-            background: #0a0a0a;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Poppins', 'Roboto', sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 16px;
-        }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
 
-        .card {
-            max-width: 100%;
-            width: 100%;
-            background: #111111;
-            border-radius: 40px;
-            border: 1px solid #222222;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
-            overflow: hidden;
-        }
+  body{
+    font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+    background:
+      radial-gradient(1000px 500px at 10% -10%, #1b2a52 0%, transparent 60%),
+      radial-gradient(900px 500px at 110% 10%, #0d3a4d 0%, transparent 55%),
+      linear-gradient(180deg,#0b1020 0%, #0a0f1c 100%);
+    color:var(--txt);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:28px 18px 40px;
+    overflow-x:hidden;
+  }
 
-        .content {
-            padding: 24px 20px 36px;
-        }
+  /* ---------- TOP LOGO (clickable -> Telegram) ---------- */
+  .logo-wrap{
+    display:flex;
+    justify-content:center;
+    margin-bottom:22px;
+  }
+  .logo-wrap a{
+    display:grid;
+    place-items:center;
+    width:96px;
+    height:96px;
+    border-radius:50%;
+    background:linear-gradient(145deg,#229ED9,#0a7fbd);
+    box-shadow:
+      0 0 0 4px rgba(34,158,217,.18),
+      0 0 34px rgba(34,158,217,.55),
+      0 12px 28px rgba(0,0,0,.55);
+    animation:logoGlow 2.6s ease-in-out infinite;
+    transition:transform .25s ease;
+  }
+  .logo-wrap a:active{transform:scale(.94);}
+  .logo-wrap svg{width:52px;height:52px;fill:#fff;}
 
-        .channel-badge {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin-bottom: 24px;
-        }
+  @keyframes logoGlow{
+    0%,100%{box-shadow:0 0 0 4px rgba(34,158,217,.18),0 0 34px rgba(34,158,217,.55),0 12px 28px rgba(0,0,0,.55);}
+    50%{box-shadow:0 0 0 8px rgba(34,158,217,.10),0 0 52px rgba(34,158,217,.85),0 12px 28px rgba(0,0,0,.55);}
+  }
 
-        .logo-circle {
-            width: 70px;
-            height: 70px;
-            border-radius: 50%;
-            overflow: hidden;
-            background: #1a1a1a;
-            border: 2px solid #ff9800;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.3);
-            flex-shrink: 0;
-        }
+  /* ---------- CARD ---------- */
+  .card{
+    width:100%;
+    max-width:520px;
+    background:linear-gradient(180deg,rgba(20,30,58,.96),rgba(16,24,46,.96));
+    border:1px solid rgba(120,170,255,.16);
+    border-radius:22px;
+    padding:30px 22px 28px;
+    box-shadow:0 24px 60px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.05);
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    inset:-40% -40% auto -40%;
+    height:220px;
+    background:radial-gradient(closest-side,rgba(0,194,255,.20),transparent);
+    pointer-events:none;
+  }
 
-        .logo-circle img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+  .badge{
+    display:inline-block;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--accent2);
+    background:rgba(34,224,161,.10);
+    border:1px solid rgba(34,224,161,.35);
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:16px;
+    font-weight:700;
+  }
 
-        .channel-name h2 {
-            font-size: 1.6rem;
-            font-weight: 800;
-            color: #ffffff;
-            letter-spacing: -0.5px;
-            line-height: 1.2;
-        }
+  h1{
+    font-size:clamp(26px,7vw,34px);
+    line-height:1.2;
+    font-weight:800;
+    letter-spacing:-.5px;
+    margin-bottom:16px;
+  }
+  h1 span{
+    background:linear-gradient(90deg,#00c2ff,#22e0a1);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+  }
 
-        .channel-name p {
-            color: #888888;
-            font-size: 0.75rem;
-            margin-top: 6px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            flex-wrap: wrap;
-        }
+  .sub{
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.65;
+    margin-bottom:24px;
+    padding:0 4px;
+  }
 
-        .verified {
-            background: #ff980020;
-            padding: 3px 10px;
-            border-radius: 30px;
-            font-size: 0.65rem;
-            color: #ff9800;
-            font-weight: 600;
-        }
+  /* ---------- FEATURE LIST ---------- */
+  .features{
+    list-style:none;
+    display:grid;
+    gap:10px;
+    text-align:left;
+    margin-bottom:26px;
+  }
+  .features li{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    color:#cfdcf5;
+    background:rgba(255,255,255,.035);
+    border:1px solid rgba(255,255,255,.06);
+    border-radius:12px;
+    padding:11px 13px;
+  }
+  .features li::before{
+    content:"✓";
+    flex:0 0 20px;
+    height:20px;
+    display:grid;
+    place-items:center;
+    font-size:12px;
+    font-weight:900;
+    color:#04121a;
+    background:linear-gradient(145deg,#22e0a1,#00c2ff);
+    border-radius:50%;
+  }
 
-        .join-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-            width: 100%;
-            background: linear-gradient(135deg, #ff9800, #f57c00);
-            border: none;
-            padding: 16px 12px;
-            font-size: 1.1rem;
-            font-weight: 800;
-            color: #ffffff;
-            text-align: center;
-            text-decoration: none;
-            border-radius: 60px;
-            transition: all 0.2s ease;
-            box-shadow: 0 8px 20px rgba(255,152,0,0.3);
-            letter-spacing: 0.5px;
-            cursor: pointer;
-        }
+  /* ---------- BLINKING BUTTONS ---------- */
+  .btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+    padding:17px 18px;
+    border:none;
+    border-radius:14px;
+    font-size:16.5px;
+    font-weight:800;
+    letter-spacing:.3px;
+    text-decoration:none;
+    cursor:pointer;
+    position:relative;
+    overflow:hidden;
+    transition:transform .15s ease;
+    -webkit-user-select:none;user-select:none;
+    color:#fff;
+    background:linear-gradient(135deg,#229ED9,#0a7fbd);
+    animation:blinkBtn 1.4s ease-in-out infinite;
+  }
+  .btn:active{transform:scale(.975);}
 
-        .join-btn:hover {
-            background: linear-gradient(135deg, #ff9800, #e65100);
-            transform: scale(0.98);
-            box-shadow: 0 4px 12px rgba(255,152,0,0.4);
-        }
+  /* second button slight delay so dono ek saath blink na ho */
+  .btn-last{animation-delay:.7s;}
 
-        .join-btn:active {
-            transform: scale(0.96);
-        }
+  @keyframes blinkBtn{
+    0%,100%{
+      box-shadow:0 0 0 0 rgba(34,158,217,.65), 0 10px 26px rgba(0,0,0,.45);
+      filter:brightness(1);
+      opacity:1;
+    }
+    50%{
+      box-shadow:0 0 0 16px rgba(34,158,217,0), 0 10px 34px rgba(34,158,217,.75);
+      filter:brightness(1.22);
+      opacity:.86;
+    }
+  }
 
-        .top-button {
-            margin-bottom: 24px;
-        }
+  /* Shine sweep */
+  .btn::after{
+    content:"";
+    position:absolute;
+    top:0;left:-120%;
+    width:60%;height:100%;
+    background:linear-gradient(100deg,transparent,rgba(255,255,255,.42),transparent);
+    transform:skewX(-22deg);
+    animation:sweep 2.8s ease-in-out infinite;
+    pointer-events:none;
+  }
+  .btn-last::after{animation-delay:1.4s;}
+  @keyframes sweep{
+    0%{left:-120%}
+    55%{left:130%}
+    100%{left:130%}
+  }
 
-        .bottom-button {
-            margin-top: 28px;
-            margin-bottom: 12px;
-        }
+  .btn svg{width:21px;height:21px;fill:currentColor;flex:0 0 auto;}
 
-        .tagline {
-            background: #1a1a1a;
-            padding: 12px 16px;
-            border-radius: 24px;
-            margin: 20px 0 20px 0;
-            border-left: 4px solid #ff9800;
-            font-weight: 500;
-            color: #cccccc;
-            font-size: 0.85rem;
-            text-align: center;
-        }
+  /* First button (heading ke just niche) ke liye thoda gap */
+  .btn-top{margin:0 0 22px;}
 
-        .points-section {
-            background: #0d0d0d;
-            border-radius: 28px;
-            padding: 20px 16px;
-            margin: 20px 0 0;
-            border: 1px solid #222222;
-        }
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce){
+    .btn,.logo-wrap a,.btn::after{animation:none !important;}
+  }
 
-        .points-section h3 {
-            color: #ff9800;
-            font-size: 1rem;
-            margin-bottom: 16px;
-            text-align: center;
-            letter-spacing: 0px;
-        }
+  /* ---------- FOOTER ---------- */
+  .foot{
+    max-width:520px;
+    margin-top:26px;
+    text-align:center;
+    font-size:11.5px;
+    line-height:1.75;
+    color:#7286a8;
+    padding:0 6px;
+  }
+  .foot strong{color:#9fb0d0;}
+  .divider{
+    width:60px;height:3px;border-radius:3px;
+    margin:0 auto 16px;
+    background:linear-gradient(90deg,#00c2ff,#22e0a1);
+    opacity:.7;
+  }
 
-        .point-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 14px;
-            padding: 5px 0;
-        }
-
-        .point-icon {
-            font-size: 22px;
-            min-width: 32px;
-        }
-
-        .point-text {
-            color: #e0e0e0;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-
-        .point-text strong {
-            color: #ff9800;
-            font-weight: 700;
-        }
-
-        .disclaimer {
-            background: #ff980010;
-            border-left: 3px solid #ff9800;
-            padding: 10px 12px;
-            margin-top: 16px;
-            border-radius: 16px;
-            font-size: 0.75rem;
-            color: #ffb74d;
-            font-weight: 600;
-            text-align: center;
-        }
-
-        .trust-badge {
-            text-align: center;
-            font-size: 0.65rem;
-            color: #666666;
-            margin-top: 20px;
-            display: flex;
-            justify-content: center;
-            gap: 16px;
-            flex-wrap: wrap;
-        }
-
-        hr {
-            border-color: #222222;
-            margin: 20px 0 12px;
-        }
-
-        .footer-text {
-            text-align: center;
-            font-size: 0.65rem;
-            color: #444444;
-            margin-top: 8px;
-        }
-
-        /* ============================================ */
-        /* 🔥 REDIRECT TIMER STYLES */
-        /* ============================================ */
-        .redirect-timer {
-            background: linear-gradient(135deg, #1a1a1a, #0d0d0d);
-            border: 2px solid #ff9800;
-            border-radius: 24px;
-            padding: 16px 20px;
-            margin: 20px 0 0;
-            text-align: center;
-            box-shadow: 0 0 30px rgba(255, 152, 0, 0.15);
-            animation: pulseGlow 1.5s ease-in-out infinite;
-        }
-
-        .redirect-timer .timer-label {
-            color: #ffb74d;
-            font-size: 0.8rem;
-            font-weight: 600;
-            margin-bottom: 8px;
-            letter-spacing: 0.5px;
-        }
-
-        .redirect-timer .timer-count {
-            color: #ff9800;
-            font-size: 2.4rem;
-            font-weight: 900;
-            line-height: 1;
-            text-shadow: 0 0 20px rgba(255, 152, 0, 0.5);
-            font-variant-numeric: tabular-nums;
-        }
-
-        .redirect-timer .timer-sub {
-            color: #888888;
-            font-size: 0.7rem;
-            margin-top: 8px;
-        }
-
-        .redirect-timer .timer-bar {
-            width: 100%;
-            height: 4px;
-            background: #222222;
-            border-radius: 10px;
-            margin-top: 12px;
-            overflow: hidden;
-        }
-
-        .redirect-timer .timer-bar-fill {
-            height: 100%;
-            background: linear-gradient(90deg, #ff9800, #f57c00);
-            border-radius: 10px;
-            width: 0%;
-            transition: width 1s linear;
-        }
-
-        @keyframes pulseGlow {
-            0%, 100% { box-shadow: 0 0 20px rgba(255, 152, 0, 0.1); }
-            50% { box-shadow: 0 0 35px rgba(255, 152, 0, 0.3); }
-        }
-
-        @media (max-width: 480px) {
-            .content {
-                padding: 20px 16px 30px;
-            }
-            .channel-name h2 {
-                font-size: 1.4rem;
-            }
-            .logo-circle {
-                width: 60px;
-                height: 60px;
-            }
-            .join-btn {
-                padding: 14px 10px;
-                font-size: 1rem;
-            }
-            .point-text {
-                font-size: 0.85rem;
-            }
-            .tagline {
-                font-size: 0.8rem;
-            }
-            .redirect-timer .timer-count {
-                font-size: 2rem;
-            }
-        }
-
-        @media (min-width: 500px) {
-            .card {
-                max-width: 460px;
-            }
-        }
-    </style>
+  @media (max-width:400px){
+    .card{padding:26px 16px 24px;border-radius:18px;}
+    .btn{font-size:15.5px;padding:16px 14px;}
+    .logo-wrap a{width:84px;height:84px;}
+    .logo-wrap svg{width:46px;height:46px;}
+  }
+</style>
 </head>
 <body>
 
-<div class="card">
-    <div class="content">
-        <!-- Logo + Channel Name -->
-        <div class="channel-badge">
-            <div class="logo-circle">
-                <img src="https://karanmetalabe.com/wp-content/uploads/2025/11/download-9.jpg" alt="PANKAJ BHARDWAJ">
-            </div>
-            <div class="channel-name">
-                <h2>PANKAJ BHARDWAJ</h2>
-                <p>📈 Stock Market Education <span class="verified">✓ OFFICIAL TG</span></p>
-            </div>
-        </div>
+  <!-- ===== LOGO → TELEGRAM LINK ===== -->
+  <div class="logo-wrap">
+    <a href="https://t.me/+YH1aO4ievsxhOGI1" target="_blank" rel="noopener noreferrer" aria-label="Join Telegram Channel">
+      <!-- Telegram logo -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M21.94 4.3a1.3 1.3 0 0 0-1.32-.2L2.7 11.2c-.95.37-.94 1.72.02 2.07l4.4 1.6 1.7 5.34c.24.74 1.2.94 1.72.36l2.4-2.65 4.5 3.3c.66.49 1.6.13 1.78-.67l3.3-15.3c.09-.42-.07-.86-.38-1.15ZM9.5 14.2l8.2-5.4-6.6 6.5-.3 3.1-1.3-4.2Z"/>
+      </svg>
+    </a>
+  </div>
 
-        <!-- SUBSCRIBE BUTTON 1 - TOP -->
-        <div class="top-button">
-            <a href="https://t.me/+uZuOlholgUoxYjQ9" target="_blank" rel="noopener noreferrer" class="join-btn" id="subscribeTopBtn">
-                🔔 SUBSCRIBE NOW - JOIN TELEGRAM 🚀
-            </a>
-        </div>
+  <!-- ===== MAIN CARD ===== -->
+  <main class="card">
+    <span class="badge">Official Channel</span>
 
-        <!-- ============================================ -->
-        <!-- AUTO REDIRECT TIMER (15 SECONDS) -->
-        <!-- ============================================ -->
-        <div class="redirect-timer" id="redirectTimer">
-            <div class="timer-label">⏳ AUTO REDIRECTING TO TELEGRAM IN</div>
-            <div class="timer-count" id="timerCount">15</div>
-            <div class="timer-sub">🚀 Please wait... You will be redirected automatically</div>
-            <div class="timer-bar">
-                <div class="timer-bar-fill" id="timerBarFill"></div>
-            </div>
-        </div>
+    <h1>Nitin Murarka<br><span>Market Insights</span></h1>
 
-        <div class="tagline">
-            🎯 Learn Options & Index Strategies | Educational Purpose Only 🚀
-        </div>
+    <!-- ===== BUTTON 1 : heading ke JUST NICHE ===== -->
+    <a class="btn btn-top"
+       href="https://t.me/+YH1aO4ievsxhOGI1"
+       target="_blank" rel="noopener noreferrer"
+       onclick="fbq('track','Lead');">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21.94 4.3a1.3 1.3 0 0 0-1.32-.2L2.7 11.2c-.95.37-.94 1.72.02 2.07l4.4 1.6 1.7 5.34c.24.74 1.2.94 1.72.36l2.4-2.65 4.5 3.3c.66.49 1.6.13 1.78-.67l3.3-15.3c.09-.42-.07-.86-.38-1.15ZM9.5 14.2l8.2-5.4-6.6 6.5-.3 3.1-1.3-4.2Z"/>
+      </svg>
+      Join Telegram Channel
+    </a>
 
-        <!-- Points Section - Education focused -->
-        <div class="points-section">
-            <h3>⚡ LEARN STOCK MARKET TRADING ⚡</h3>
-            
-            <div class="point-item">
-                <span class="point-icon">📘</span>
-                <span class="point-text"><strong>✅ Learn Options Trading Strategies</strong></span>
-            </div>
-            
-            <div class="point-item">
-                <span class="point-icon">📊</span>
-                <span class="point-text"><strong>✅ Technical Analysis Education</strong></span>
-            </div>
-            
-            <div class="point-item">
-                <span class="point-icon">🎯</span>
-                <span class="point-text"><strong>✅ Nifty & BankNifty Learning</strong></span>
-            </div>
-            
-            <div class="disclaimer">
-                ⚠️ DISCLAIMER : FOR EDUCATIONAL PURPOSE ONLY | NOT FINANCIAL ADVICE
-            </div>
-        </div>
+    <p class="sub">
+      Daily market updates, learning resources and educational content — delivered straight to your Telegram.
+    </p>
 
-        <!-- SUBSCRIBE BUTTON 2 - BOTTOM -->
-        <div class="bottom-button">
-            <a href="https://t.me/+uZuOlholgUoxYjQ9" target="_blank" rel="noopener noreferrer" class="join-btn" id="subscribeBottomBtn">
-                ⚡ SUBSCRIBE NOW & GET FREE EDUCATIONAL CONTENT ⚡
-            </a>
-        </div>
+    <ul class="features">
+      <li>Daily market &amp; trend updates</li>
+      <li>Educational breakdowns &amp; concepts</li>
+      <li>Important news alerts in real time</li>
+      <li>Free to join — no hidden charges</li>
+    </ul>
 
-        <!-- Trust Signals (Removed unverified "10k+" to comply with policy) -->
-        <div class="trust-badge">
-            <span>🔒 100% Free Channel</span>
-            <span>⏱️ Market Insights</span>
-            <span>🎯 Nifty/BankNifty Focus</span>
-        </div>
+    <!-- ===== BUTTON 2 : LAST ME ===== -->
+    <a class="btn btn-last"
+       href="https://t.me/+YH1aO4ievsxhOGI1"
+       target="_blank" rel="noopener noreferrer"
+       onclick="fbq('track','Lead');">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21.94 4.3a1.3 1.3 0 0 0-1.32-.2L2.7 11.2c-.95.37-.94 1.72.02 2.07l4.4 1.6 1.7 5.34c.24.74 1.2.94 1.72.36l2.4-2.65 4.5 3.3c.66.49 1.6.13 1.78-.67l3.3-15.3c.09-.42-.07-.86-.38-1.15ZM9.5 14.2l8.2-5.4-6.6 6.5-.3 3.1-1.3-4.2Z"/>
+      </svg>
+      Join Telegram Channel
+    </a>
+  </main>
 
-        <hr />
-        <div class="footer-text">
-            📍 PANKAJ BHARDWAJ | Learn With Accuracy & Discipline
-        </div>
-    </div>
-</div>
+  <!-- ===== FOOTER / DISCLAIMER (Meta-safe) ===== -->
+  <footer class="foot">
+    <div class="divider"></div>
+    <p>
+      <strong>Disclaimer:</strong> This page is for informational and educational purposes only.
+      We are not a SEBI-registered investment advisor and do not provide investment advice,
+      portfolio management or personalised recommendations. All content shared is general in nature.
+      Please consult a qualified financial advisor before making any financial decisions.
+      Investments are subject to market risk.
+    </p>
+    <p style="margin-top:12px;">© <span id="yr"></span> Nitin Murarka. All rights reserved.</p>
+  </footer>
 
-<!-- ============================================================ -->
-<!-- EVENT TRACKING (Compliant with NEW PIXEL ID) -->
-<!-- ============================================================ -->
-<script>
-    (function() {
-        const TELEGRAM_LINK = "https://t.me/+uZuOlholgUoxYjQ9";
-        const TELEGRAM_CODE = "uZuOlholgUoxYjQ9";
-        const PIXEL_ID = "2000733960592444"; 
-        const REDIRECT_SECONDS = 15; 
-        
-        const topBtn = document.getElementById('subscribeTopBtn');
-        const bottomBtn = document.getElementById('subscribeBottomBtn');
-        const timerCountEl = document.getElementById('timerCount');
-        const timerBarFill = document.getElementById('timerBarFill');
-        
-        if (topBtn) topBtn.href = TELEGRAM_LINK;
-        if (bottomBtn) bottomBtn.href = TELEGRAM_LINK;
-        
-        const isFbqReady = () => typeof fbq === 'function';
-        const getDevice = () => /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
-        
-        let redirectFired = false;
-        let userClickedButton = false;
-        
-        function startAutoRedirect() {
-            let secondsLeft = REDIRECT_SECONDS;
-            if (timerCountEl) timerCountEl.textContent = secondsLeft;
-            if (timerBarFill) timerBarFill.style.width = '0%';
-            
-            const interval = setInterval(function() {
-                secondsLeft--;
-                if (timerCountEl) timerCountEl.textContent = secondsLeft;
-                if (timerBarFill) {
-                    const progress = ((REDIRECT_SECONDS - secondsLeft) / REDIRECT_SECONDS) * 100;
-                    timerBarFill.style.width = progress + '%';
-                }
-                
-                if (secondsLeft <= 0) {
-                    clearInterval(interval);
-                    if (!userClickedButton && !redirectFired) {
-                        redirectFired = true;
-                        console.log('🚀 Auto-redirecting to Telegram...');
-                        window.location.href = TELEGRAM_LINK;
-                    }
-                }
-            }, 1000);
-        }
-        
-        function fireCompleteTracking(buttonElement) {
-            let position = 'unknown';
-            if (buttonElement && buttonElement.id === 'subscribeTopBtn') position = 'Top_Hero_Button';
-            else if (buttonElement && buttonElement.id === 'subscribeBottomBtn') position = 'Bottom_CTA_Button';
-            
-            if (!isFbqReady()) return;
-            
-            // 标准事件：Lead
-            fbq('track', 'Lead', {
-                content_name: 'PANKAJ_BHARDWAJ_Telegram_Education',
-                content_category: 'Stock_Market_Education',
-                button_location: position,
-                method: 'Telegram_Subscribe_Button'
-            });
-            
-            // 标准事件：CompleteRegistration
-            fbq('track', 'CompleteRegistration', {
-                registration_method: 'Telegram_Subscribe_Button',
-                status: 'initiated_subscribe',
-                button_used: position
-            });
-            
-            // 自定义事件：SubscribeButtonClick
-            fbq('trackCustom', 'SubscribeButtonClick', {
-                button_position: position,
-                channel: 'Telegram'
-            });
-            
-            console.log(`✅ Events fired for: ${position}`);
-        }
-        
-        function attachClickHandler(button, name) {
-            if (!button) return;
-            let processing = false;
-            
-            button.addEventListener('click', function(e) {
-                if (processing) return;
-                processing = true;
-                userClickedButton = true;
-                redirectFired = true;
-                fireCompleteTracking(button);
-                setTimeout(() => { processing = false; }, 400);
-                return true;
-            });
-        }
-        
-        attachClickHandler(topBtn, 'Top Subscribe Button');
-        attachClickHandler(bottomBtn, 'Bottom Subscribe Button');
-        
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', startAutoRedirect);
-        } else {
-            startAutoRedirect();
-        }
-        
-        // 额外的可见性追踪（合规）
-        if (isFbqReady()) {
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        fbq('trackCustom', 'SubscribeButtonImpression', {
-                            button_id: entry.target.id
-                        });
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.5 });
-            
-            if (topBtn) observer.observe(topBtn);
-            if (bottomBtn) observer.observe(bottomBtn);
-        }
-        
-        // 确保所有 t.me 链接安全
-        document.querySelectorAll('a[href*="t.me"]').forEach(link => {
-            link.setAttribute('target', '_blank');
-            link.setAttribute('rel', 'noopener noreferrer');
-            if (link.classList.contains('join-btn')) link.href = TELEGRAM_LINK;
-        });
-        
-        console.log(`✅ Pixel ID: ${PIXEL_ID} | Auto Redirect: ${REDIRECT_SECONDS}s`);
-    })();
-</script>
-
-<!-- NOSCRIPT fallback -->
-<noscript>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2000733960592444&ev=Lead&noscript=1"/>
-    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2000733960592444&ev=CompleteRegistration&noscript=1"/>
-</noscript>
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
